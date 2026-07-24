@@ -4,8 +4,10 @@ import sys
 from copystatic import copy_static_files_r
 from genpage import generate_pages_recursive
 
+import utils.transport
+import utils.session
 if sys.argv:
-    basepath = sys.argv[0]
+    basepath = sys.argv[1]
 else:
     basepath = "/"
 
